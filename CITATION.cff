@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or derived data, please cite the manuscript below."
+title: "Pre-Deployment Diagnostics for AI-Assisted Prognostic Prediction Using the Yale Brain Metastases Longitudinal Data"
+authors:
+  - family-names: "Ewing"
+    given-names: "M. Antony"
+    orcid: "https://orcid.org/0009-0005-1550-1718"
+    affiliation: "Conquer Medical Research"
+    email: "mae@conquermedical.health"
+version: "1.0.0"
+date-released: "2026-04-17"
+license: "MIT"
+repository-code: "https://github.com/conquerrisk/Ewing_Diagnostic_Prognostic_Limits_AI"
+preferred-citation:
+  type: article
+  title: "Pre-Deployment Diagnostics for AI-Assisted Prognostic Prediction Using the Yale Brain Metastases Longitudinal Data"
+  authors:
+    - family-names: "Ewing"
+      given-names: "M. Antony"
+      orcid: "https://orcid.org/0009-0005-1550-1718"
+  journal: "NEJM AI"
+  year: 2026
+  notes: "Submitted"
