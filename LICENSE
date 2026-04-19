@@ -1,21 +1,35 @@
-MIT License
+Copyright © 2026 M. Antony Ewing, Conquer Medical Research.
+All rights reserved.
 
-Copyright (c) 2026 M. Antony Ewing, Conquer Medical Research
+This manuscript, together with all accompanying text, figures, tables, data selections,
+analytical structure, methods, formulations, terminology, and associated documentation
+(the “Work”), is proprietary and confidential to M. Antony Ewing and Conquer Medical Research.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+No part of this Work may be copied, reproduced, distributed, transmitted, displayed,
+published, translated, adapted, summarized, reverse engineered, used to prepare derivative
+works, or otherwise used in any form or by any means, whether commercial or noncommercial,
+without the prior express written permission of M. Antony Ewing.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No license, whether express or implied, is granted under any copyright, patent, trade secret,
+or other intellectual property right of M. Antony Ewing or Conquer Medical Research by the
+disclosure, delivery, review, or possession of this Work.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This Work is provided solely for personal review or confidential evaluation, where applicable.
+Any unauthorized use, reliance, citation beyond fair scholarly reference, reproduction,
+disclosure, dissemination, or exploitation of this Work, in whole or in part, is strictly prohibited.
+
+Nothing in this notice shall be construed as granting permission to practice, implement,
+replicate, commercialize, or otherwise use any invention, method, system, framework, claim,
+or subject matter that is described in, related to, or may be covered by any provisional,
+non-provisional, pending, or future patent application of M. Antony Ewing or Conquer Medical Research.
+
+All patent rights, including without limitation rights in any provisional patent application
+and any continuation, continuation-in-part, division, foreign counterpart, reissue, reexamination,
+or other related filing, are expressly reserved.
+
+THE WORK IS PROVIDED “AS IS” FOR LIMITED REVIEW PURPOSES ONLY, WITHOUT ANY REPRESENTATION
+OR WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+ACCURACY, COMPLETENESS, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT,
+OR FREEDOM TO OPERATE. IN NO EVENT SHALL M. ANTONY EWING OR CONQUER MEDICAL RESEARCH BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, EXEMPLARY, OR OTHER DAMAGES
+ARISING FROM OR RELATED TO ACCESS TO, REVIEW OF, OR USE OF THIS WORK.
